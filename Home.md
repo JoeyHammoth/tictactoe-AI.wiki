@@ -7,7 +7,7 @@ A Tic-Tac-Toe AI program using Tkinter provides a graphical user interface (GUI)
 
 
 # What is Tic Tac Toe AI for?
-
+This application is used for experimenting with adversarial game playing AI algorithms in playing tic tac toe. It is a project to learn about Tkinter, multithreading in Python and AI/ML in adversarial game playing.  
 
 # How does Tic Tac Toe AI work?
 
@@ -36,7 +36,4 @@ The MLP/NN-based approach involves training a neural network to predict the best
 The number of training games can be adjusted by specifying how many random games or games played by an expert AI are used to generate training data.
 
 ## Tkinter GUI
-
-
-# Does Tic Tac Toe AI accomplish it's goals?
-
+The GUI for the application is created using Tkinter. Communication between Tkinter and the AI models were facilitated by multithreading, where there are two threads exchanging information in a turn based manner. Specifically, when a user has chosen a move, an arbiter gives that information from Tkinter to the AI model, which then changes it's own internal game state to reflect the newly added human move. After the AI model has generated a move itself, then the arbiter will give that information to Tkinter where it will update the board game UI to reflect the new game state. 
